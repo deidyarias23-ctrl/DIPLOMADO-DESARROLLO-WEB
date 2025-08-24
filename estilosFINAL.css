@@ -1,0 +1,52 @@
+h1{
+    color: aqua;
+}
+
+.mititulo{
+    color: rgb(122, 82, 55);
+    background-color: rgb(228, 218, 205);
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center; 
+}
+
+.dostitulo{
+    color: rgba(122, 82, 55);
+    background-color: antiquewhite;
+    font-size: 30px;
+    font-family: cursive;
+    text-align: center;
+}
+
+.trestitulo{
+    color: rgb(97, 60, 38);
+    font-size: 30px;
+    font-family: cursive;
+    text-align: center;
+}
+.cuatrotitulo{
+    color: rgb(175, 107, 44);
+    font-size: 30px;
+    font-family: sans-serif;
+    text-align: center;
+}
+.cincotitulo{
+    color: rgb(114, 59, 14);
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.imagenes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+body{
+    background-image: url(https://i.pinimg.com/736x/fb/98/2c/fb982c76a43009ee76f5d24b3e6f05e6.jpg);
+    background-size: cover;
+}
+.imgs{
+    text-align: center;
+}
+

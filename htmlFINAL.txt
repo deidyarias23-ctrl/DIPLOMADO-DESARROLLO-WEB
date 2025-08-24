@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1 class="mititulo">Aseo Personal Y Del Hogar</h1>
+            <ul>
+                <li> <a href="">Acerca de nosotros</a></li>
+                <li> <a href="#servicios">Nuestros servicios</a></li>
+                <li><a href="./contcato.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2 class="dostitulo">Acerca de nosotros</h2>
+            <p class="trestitulo">Somos una compañia familiar dedicada a la venta de productos de aseo general y personal de todos los gustos a nivel familiar e individual</p>
+        </section>
+        <section id="servicios">
+            <h2 class="dostitulo">Nuestros servicios</h2>
+            <p class="trestitulo">Ofrecemos variedad en productos ya conosidos en el mercado familiar para la compra de estos, teniendo un servicio inlcuido de domicilio hasta el lugar de tu vivienda, ofreciendote calidad y seguridad en la compra a realizar</p>
+<ul class="cuatrotitulo">
+        <li>Jabon personal y de uso general</li>
+        <li>Limpia pisos</li>
+        <li>Shampoo y acondicionador</li>
+        <li>Cremas corporales</li>
+        <li>Limpieza bucal</li>
+        <li>Proteccion femenina (toallas higienicas, protectores y tampones)</li>
+    </ul>
+    </section>
+</div>
+<section class="imgs">
+    <img src="https://i.pinimg.com/736x/92/5f/4d/925f4df4c5cf58eaed645ccd0c34a6eb.jpg" alt="" width="200px">
+    <img src="https://i.pinimg.com/1200x/8a/fb/e7/8afbe7111b01d021518193452a9b92cd.jpg" alt="" width="200px">
+    <img src="https://i.pinimg.com/1200x/99/40/d3/9940d3f509eaf116b1fc1e21e2ff94d3.jpg" alt="" width="200px">
+    <img src="https://i.pinimg.com/736x/60/28/3f/60283f20762c23151890f3f870d02005.jpg" alt="" width="200px">
+    <img src="https://i.pinimg.com/736x/8e/0d/cd/8e0dcdb6efd724d6d8dd96118a42c301.jpg" alt="" width="200px">
+        </section>
+    </main>
+    <footer class="cincotitulo">
+        <p>Todos los productos de tu gusto entregados en la puerta de tu casa</p>
+        <p>Ig:Productos.colombia</p>
+        <p>Cel:3115282664</p>
+    </footer>
+    <script src="./index.js"></script>
+</body>
+</html>
+
+<video width="400" controls>
+      <source src="video/demo.mp4" type="video/mp4">
+    </video>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 - Proyecto colaborativo</p>
+  </footer>
+</body>
+</html>
+<h2>Registro de usuario</h2>
+<form id="formRegistro">
+  <label>Nombre:</label>
+  <input type="text" id="nombre" required><br>
+  
+  <label>Email:</label>
+  <input type="email" id="email" required><br>
+  
+  <label>Mensaje:</label>
+  <textarea id="mensaje"></textarea><br>
+  
+  <button type="submit">Enviar</button>
+</form>
+
+<div id="resultado"></div>
+
+<script src="js/script.js"></script>
